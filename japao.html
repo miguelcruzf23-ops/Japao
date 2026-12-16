@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japão: a terra do sol nascente</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--indigo:#1d3461;--torii:#d9381e;--papel:#f7f8fa;--tinta:#1b1f2a;--ouro:#c9a227}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{font-family:'Zen Kaku Gothic New',sans-serif;background:var(--papel);color:var(--tinta);line-height:1.7}
+h1,h2,h3{font-family:'Shippori Mincho',serif;line-height:1.25}
+a{color:var(--torii)}
+.menu{position:sticky;top:0;z-index:5;background:var(--indigo);padding:.7rem 1rem}
+.menu-lista{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:center;list-style:none}
+.menu-link{color:#fff;text-decoration:none}
+.menu-link:hover,.menu-link:focus{border-bottom:2px solid var(--ouro)}
+.capa{min-height:75vh;display:flex;align-items:flex-end;padding:2rem 6%;background:var(--indigo) center/cover;color:#fff;position:relative}
+.capa-titulo{font-size:clamp(3rem,10vw,7rem);text-shadow:0 3px 18px #000}
+.capa-texto{font-size:1.2rem;text-shadow:0 2px 8px #000}
+.capa-kanji{position:absolute;top:2rem;right:6%;writing-mode:vertical-rl;background:var(--torii);padding:1rem .5rem;font:700 2.5rem 'Shippori Mincho',serif}
+.secao{max-width:1000px;margin:auto;padding:3.5rem 1.2rem}
+.titulo{font-size:2.1rem;color:var(--indigo);border-left:8px solid var(--torii);padding-left:.8rem;margin-bottom:1.2rem}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.5rem}
+.foto img{width:100%;height:230px;object-fit:cover;display:block;background:#dde1ea}
+.foto figcaption{padding-top:.4rem}
+.lista{padding-left:1.3rem}
+.lista li{margin-bottom:.5rem}
+.tabela-caixa{overflow-x:auto}
+.tabela{width:100%;border-collapse:collapse;background:#fff}
+.tabela th{background:var(--indigo);color:#fff}
+.tabela th,.tabela td{padding:.7rem;border-bottom:1px solid #d5d9e2;text-align:left}
+.tabela tbody tr:hover{background:#fdeeea}
+.botao{font:inherit;background:var(--torii);color:#fff;border:0;border-radius:4px;padding:.6rem 1.2rem;cursor:pointer;margin:.3rem .3rem 0 0}
+.resposta{font-size:1.4rem;margin-top:1rem;min-height:2.4rem}
+.formulario{display:grid;gap:.9rem;max-width:520px}
+.campo{width:100%;font:inherit;padding:.6rem;border:2px solid #c5cad6;border-radius:4px}
+.campo.invalido{border-color:var(--torii);background:#fdeeea}
+.erro{color:var(--torii);font-size:.9rem;display:block}
+.sucesso{color:#17692f;font-weight:700}
+.rodape{background:var(--indigo);color:#fff;text-align:center;padding:1.5rem}
+.rodape a{color:var(--ouro)}
+</style>
+</head>
+<body>
+
+<nav class="menu">
+  <ul class="menu-lista">
+    <li><a class="menu-link" href="#historia">História</a></li>
+    <li><a class="menu-link" href="#cultura">Cultura</a></li>
+    <li><a class="menu-link" href="#culinaria">Culinária</a></li>
+    <li><a class="menu-link" href="#folclore">Folclore e tradições</a></li>
+    <li><a class="menu-link" href="#turismo">Turismo</a></li>
+    <li><a class="menu-link" href="#idioma">Idioma</a></li>
+    <li><a class="menu-link" href="#contato">Contato</a></li>
+  </ul>
+</nav>
+
+<header class="capa" id="capa">
+  <div class="capa-kanji" lang="ja">日本</div>
+  <div>
+    <h1 class="capa-titulo">Japão</h1>
+    <p class="capa-texto">Um arquipélago onde templos milenares convivem com trens-bala.</p>
+  </div>
+</header>
+
+<main>
+<section class="secao">
+  <h2 class="titulo">O país em resumo</h2>
+  <div class="tabela-caixa">
+    <table class="tabela">
+      <tbody>
+        <tr><th>Capital</th><td>Tóquio</td></tr>
+        <tr><th>Continente</th><td>Ásia</td></tr>
+        <tr><th>População</th><td>Cerca de 123 milhões</td></tr>
+        <tr><th>Moeda</th><td>Iene (¥)</td></tr>
+        <tr><th>Governo</th><td>Monarquia constitucional parlamentarista</td></tr>
+        <tr><th>Divisão</th><td>47 províncias</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="secao" id="historia">
+  <h2 class="titulo">História</h2>
+  <div class="tabela-caixa">
+    <table class="tabela">
+      <thead><tr><th>Período</th><th>O que marcou</th></tr></thead>
+      <tbody>
+        <tr><td>Jomon (c. 14000–300 a.C.)</td><td>Povos caçadores-coletores e cerâmica com marcas de corda.</td></tr>
+        <tr><td>Nara (710–794)</td><td>Primeira capital duradoura e expansão do budismo.</td></tr>
+        <tr><td>Heian (794–1185)</td><td>Corte em Kyoto e florescimento da literatura.</td></tr>
+        <tr><td>Kamakura (1185–1333)</td><td>Ascensão dos samurais e do governo dos xoguns.</td></tr>
+        <tr><td>Edo (1603–1868)</td><td>Paz sob os Tokugawa e forte restrição ao contato exterior.</td></tr>
+        <tr><td>Meiji (1868–1912)</td><td>Modernização e industrialização aceleradas.</td></tr>
+        <tr><td>Pós-guerra (1945 em diante)</td><td>Reconstrução, nova Constituição e potência tecnológica.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="secao" id="cultura">
+  <h2 class="titulo">Cultura</h2>
+  <p>A cultura japonesa valoriza harmonia, respeito e cuidado com os detalhes.</p>
+  <ul class="lista">
+    <li><strong>Cerimônia do chá:</strong> preparo ritual do matcha.</li>
+    <li><strong>Ikebana e shodō:</strong> arranjo de flores e caligrafia.</li>
+    <li><strong>Teatro:</strong> nô e kabuki.</li>
+    <li><strong>Cultura pop:</strong> mangá, anime e videogames.</li>
+  </ul>
+  <div class="galeria">
+    <figure class="foto" data-wiki="Japanese_tea_ceremony"><img alt="Cerimônia do chá"><figcaption>Cerimônia do chá</figcaption></figure>
+    <figure class="foto" data-wiki="Kabuki"><img alt="Teatro kabuki"><figcaption>Kabuki</figcaption></figure>
+    <figure class="foto" data-wiki="Kimono"><img alt="Quimono"><figcaption>Quimono</figcaption></figure>
+  </div>
+</section>
+
+<section class="secao" id="culinaria">
+  <h2 class="titulo">Culinária</h2>
+  <p>O washoku, a culinária tradicional, é Patrimônio Cultural Imaterial da UNESCO. A base é arroz, peixe, soja e ingredientes da estação.</p>
+  <div class="galeria">
+    <figure class="foto" data-wiki="Sushi"><img alt="Sushi"><figcaption><strong>Sushi:</strong> arroz temperado com peixe ou vegetais.</figcaption></figure>
+    <figure class="foto" data-wiki="Ramen"><img alt="Lámen"><figcaption><strong>Lámen:</strong> macarrão em caldo quente.</figcaption></figure>
+    <figure class="foto" data-wiki="Tempura"><img alt="Tempurá"><figcaption><strong>Tempurá:</strong> frituras de massa leve.</figcaption></figure>
+    <figure class="foto" data-wiki="Wagashi"><img alt="Doces wagashi"><figcaption><strong>Wagashi:</strong> doces que acompanham o chá.</figcaption></figure>
+  </div>
+</section>
+
+<section class="secao" id="folclore">
+  <h2 class="titulo">Folclore, tradições e costumes</h2>
+  <h3>Seres do folclore</h3>
+  <ul class="lista">
+    <li><strong>Kitsune:</strong> raposa mágica, mensageira da divindade Inari.</li>
+    <li><strong>Tengu:</strong> guardião das montanhas, muitas vezes de nariz longo.</li>
+    <li><strong>Kappa:</strong> criatura dos rios com um prato de água na cabeça.</li>
+  </ul>
+  <h3>Festas tradicionais</h3>
+  <ul class="lista">
+    <li><strong>Shōgatsu:</strong> Ano-Novo, com visita a santuários.</li>
+    <li><strong>Hanami:</strong> contemplação das cerejeiras na primavera.</li>
+    <li><strong>Tanabata:</strong> pedidos escritos em papéis pendurados no bambu.</li>
+    <li><strong>Obon:</strong> homenagem aos antepassados no verão.</li>
+  </ul>
+  <h3>Costumes do dia a dia</h3>
+  <ol class="lista">
+    <li>Tirar os sapatos ao entrar em casa.</li>
+    <li>Cumprimentar com uma reverência (ojigi).</li>
+    <li>Dizer “itadakimasu” antes de comer.</li>
+    <li>Não espetar os hashis em pé no arroz.</li>
+  </ol>
+  <div class="galeria">
+    <figure class="foto" data-wiki="Hanami"><img alt="Hanami sob as cerejeiras"><figcaption>Hanami</figcaption></figure>
+    <figure class="foto" data-wiki="Tanabata"><img alt="Festival Tanabata"><figcaption>Tanabata</figcaption></figure>
+    <figure class="foto" data-wiki="Kitsune"><img alt="Representação de kitsune"><figcaption>Kitsune</figcaption></figure>
+  </div>
+</section>
+
+<section class="secao" id="turismo">
+  <h2 class="titulo">Pontos turísticos</h2>
+  <div class="galeria">
+    <figure class="foto" data-wiki="Mount_Fuji"><img alt="Monte Fuji"><figcaption><strong>Monte Fuji:</strong> ponto mais alto do país, com 3.776 m.</figcaption></figure>
+    <figure class="foto" data-wiki="Fushimi_Inari-taisha"><img alt="Santuário Fushimi Inari"><figcaption><strong>Fushimi Inari, Kyoto:</strong> caminho de milhares de portais torii.</figcaption></figure>
+    <figure class="foto" data-wiki="Kinkaku-ji"><img alt="Templo Kinkaku-ji"><figcaption><strong>Kinkaku-ji, Kyoto:</strong> o Pavilhão Dourado.</figcaption></figure>
+    <figure class="foto" data-wiki="Himeji_Castle"><img alt="Castelo de Himeji"><figcaption><strong>Castelo de Himeji:</strong> a “garça branca”.</figcaption></figure>
+  </div>
+</section>
+
+<section class="secao" id="idioma">
+  <h2 class="titulo">Idioma</h2>
+  <p>O japonês combina três escritas: <strong>hiragana</strong>, <strong>katakana</strong> (muito usada em palavras estrangeiras) e <strong>kanji</strong> (ideogramas de origem chinesa).</p>
+  <p>Clique para aprender uma expressão:</p>
+  <button class="botao frase" data-txt="こんにちは (konnichiwa): boa tarde / olá">Olá</button>
+  <button class="botao frase" data-txt="ありがとう (arigatō): obrigado">Obrigado</button>
+  <button class="botao frase" data-txt="すみません (sumimasen): com licença / desculpe">Com licença</button>
+  <button class="botao frase" data-txt="さようなら (sayōnara): adeus">Adeus</button>
+  <p class="resposta" id="resposta" aria-live="polite"></p>
+</section>
+
+<section class="secao" id="contato">
+  <h2 class="titulo">Planeje sua viagem</h2>
+  <form class="formulario" id="form" novalidate>
+    <label>Nome
+      <input class="campo" id="nome" type="text"><span class="erro"></span></label>
+    <label>E-mail
+      <input class="campo" id="email" type="email"><span class="erro"></span></label>
+    <label>Destino favorito
+      <select class="campo" id="destino">
+        <option value="">Selecione</option><option>Tóquio</option><option>Kyoto</option><option>Osaka</option><option>Monte Fuji</option>
+      </select><span class="erro"></span></label>
+    <label>Data da viagem
+      <input class="campo" id="data" type="date"><span class="erro"></span></label>
+    <label>Mensagem
+      <textarea class="campo" id="mensagem" rows="4"></textarea><span class="erro"></span></label>
+    <button class="botao" type="submit">Enviar</button>
+    <p class="sucesso" id="sucesso" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer class="rodape">
+  <p>Trabalho sobre o Japão. Fotos: Wikipédia (clique em uma foto para ver a fonte). <a href="https://www.japan.travel/pt/" target="_blank" rel="noopener">Turismo oficial do Japão</a></p>
+</footer>
+
+<script>
+// Busca as fotos na Wikipédia (precisa de internet)
+async function buscar(titulo) {
+  const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + titulo);
+  if (!r.ok) throw new Error('Falha');
+  return r.json();
+}
+document.querySelectorAll('.foto').forEach(async figura => {
+  try {
+    const d = await buscar(figura.dataset.wiki);
+    const img = figura.querySelector('img');
+    img.src = d.thumbnail.source;
+    img.style.cursor = 'pointer';
+    img.onclick = () => window.open(d.content_urls.desktop.page, '_blank');
+  } catch (e) {
+    figura.querySelector('img').alt += ' (foto indisponível)';
+  }
+});
+buscar('Mount_Fuji').then(d => {
+  document.getElementById('capa').style.backgroundImage = `url("${d.originalimage.source}")`;
+}).catch(() => {});
+
+// Botões de idioma
+document.querySelectorAll('.frase').forEach(botao => {
+  botao.onclick = () => document.getElementById('resposta').textContent = botao.dataset.txt;
+});
+
+// Validação do formulário
+const form = document.getElementById('form');
+const sucesso = document.getElementById('sucesso');
+const hoje = new Date().toLocaleDateString('en-CA'); // formato AAAA-MM-DD
+document.getElementById('data').min = hoje;
+
+const regras = {
+  nome: v => v.length >= 3 ? '' : 'Digite pelo menos 3 letras.',
+  email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : 'Digite um e-mail válido, como nome@site.com.',
+  destino: v => v ? '' : 'Escolha um destino.',
+  data: v => v && v >= hoje ? '' : 'Escolha uma data a partir de hoje.',
+  mensagem: v => v.length >= 10 ? '' : 'Escreva pelo menos 10 caracteres.'
+};
+
+form.addEventListener('submit', evento => {
+  evento.preventDefault();
+  let valido = true;
+  for (const id in regras) {
+    const campo = document.getElementById(id);
+    const erro = regras[id](campo.value.trim());
+    campo.classList.toggle('invalido', erro !== '');
+    campo.nextElementSibling.textContent = erro;
+    if (erro) valido = false;
+  }
+  sucesso.textContent = '';
+  if (valido) {
+    sucesso.textContent = `Obrigado, ${document.getElementById('nome').value.trim()}! Dados validados com sucesso.`;
+    form.reset();
+  }
+});
+</script>
+</body>
+</html>
